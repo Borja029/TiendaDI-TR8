@@ -1,0 +1,12 @@
+﻿bin/
+obj/
+.vs/
+*.user
+appsettings.Development.json
+*.pfx
+*.snk
+publish/
+*.msix
+AppPackages/
+ejecutables/
+ejecutables_practica4/
